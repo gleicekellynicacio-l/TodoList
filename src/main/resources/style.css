@@ -1,0 +1,33 @@
+.tela {
+    -fx-background-color: #f4f6f9;
+    -fx-font-family: "Arial";
+}
+
+.titulo {
+    -fx-font-size: 28px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #243b53;
+}
+
+.subtitulo {
+    -fx-font-size: 14px;
+    -fx-text-fill: #627d98;
+}
+
+.button {
+    -fx-background-color: #2878d0;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-background-radius: 8px;
+    -fx-padding: 9px 16px;
+}
+
+.text-field {
+    -fx-background-radius: 8px;
+    -fx-padding: 10px;
+}
+
+.list-view {
+    -fx-background-radius: 8px;
+    -fx-border-radius: 8px;
+}
