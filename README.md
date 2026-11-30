@@ -4,10 +4,7 @@ Aplicação desktop de gerenciamento de tarefas desenvolvida em Java, com interf
 
 ## 📸 Demonstração
 
-<img width="1280" height="963" alt="WhatsApp Image 2026-11-30 at 19 35 58" src="https://github.com/user-attachments/assets/c7267e08-ba09-475a-903f-6f8f51895a1d" /><img width="720" height="1280" alt="WhatsApp Image 2026-11-30 at 19 35 58 (1)" src="https://github.com/user-attachments/assets/f815747a-6d82-4b42-bbb6-5e8689148f12" />
-
-
-
+<img width="1280" height="963" alt="WhatsApp Image 2026-11-30 at 19 35 58" src="https://github.com/user-attachments/assets/c7267e08-ba09-475a-903f-6f8f51895a1d" />
 
 
 🎬 **Vídeo de demonstração:** 
